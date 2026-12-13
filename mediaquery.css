@@ -1,0 +1,190 @@
+@import url(style.css);
+
+/* hero */
+@media screen and (width<=767px){
+.left{
+    margin: 0 auto;
+    width:80%;
+    /* background-color: blueviolet; */
+}
+}
+@media screen and (width<=576px){
+.right{
+    display: none;
+}
+}
+@media screen and (width<=500px){
+.card-title{
+    font-size: 4rem;
+}
+.card-text{
+    font-size: 1rem;
+}
+}
+@media screen and (width<425px){
+.arroww{
+    display: none;
+}
+}
+@media screen and (width<=397px){
+    .left{
+        width: 90%;
+    }
+.card-title{
+    font-size: 3.7rem;
+}
+.card-text{
+    font-size: 1rem;
+}
+}
+@media screen and (width<=335px){
+.card-title{
+    font-size: 3.5rem;
+}
+}
+/* skills */
+@media screen and (width>=1024px){
+.top{
+    width: 1000px;
+}
+}
+@media screen and ( 767px<= width<=1024px){
+.top{
+    justify-content:flex-start;
+    gap:20px ;
+}
+}
+@media screen and (width<=480px){
+.one{
+    width: 150px;
+    height: 150px;
+}
+.one{
+    font-size: 2rem;
+}
+}
+@media screen and (width<=375px){
+.one{
+    width: 120px;
+    height: 120px;
+}
+.topup{
+    font-size: 0.8rem;
+}
+}
+/* about */
+@media screen and (width<=700px){
+.chota{
+    font-size: 3rem;
+}
+}
+@media screen and (width<=543px){
+.abouthero{
+    height: 230px;
+}
+.chota{
+    font-size: 2.8rem;
+}
+.verychota{
+    font-size: 0.9rem;
+}
+}
+@media screen and (width<=500px){
+.cards2{
+    width:200px;
+}
+.star{
+    width: 80px;
+    height: 80px;
+}
+.chota{
+    font-size: 2.5rem;
+}
+}
+@media screen and (width<=440px){
+.cards2{
+    width:150px;
+}
+.beech{
+    margin-top: 5px;
+}
+.star{
+    width: 60px;
+    height: 60px;
+}
+.chota{
+    font-size: 2rem;
+}
+.abouthero{
+    height: 180px;
+    gap: 5px;
+}
+}
+/* portfolio */
+
+@media screen and (width>1024px){
+.belowbox{
+    width:400px;
+    height:200px;
+}
+.carousel-item>img{
+    width:350px;
+    height:200px;
+}
+}
+@media screen and (width<850px){
+.carousel-item{
+    flex: 0 0 40%;
+}
+}
+@media screen and (width<700px){
+.carousel-item>img{
+    width:82%;
+    height:170px;
+}
+.belowbox{
+    width:94%;
+    height:170px;
+}
+.belowbox>h2{
+    font-size: 1.5rem;
+}
+.belowbox>p{
+    font-size: 0.9rem;
+}
+}
+@media screen and (width<600px){
+.carousel-item{
+    flex: 0 0 50%;
+}
+}
+@media screen and (width<485px){
+.belowbox>h2{
+    font-size: 1.3rem;
+}
+.belowbox>p{
+    font-size: 0.8rem;
+}
+}
+@media screen and (width<431px){
+.carousel-item{
+    flex: 0 0 70%;
+}
+}
+/* footer */
+@media screen and (width<580px){
+.footup{
+    font-size: 2rem;
+}
+.footdown{
+    font-size: 0.8rem;
+}
+}
+@media screen and (width<360px){
+.footup{
+    font-size: 1.8rem;
+}
+.footdown{
+    font-size: 0.7rem;
+}
+}
